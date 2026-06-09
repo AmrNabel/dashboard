@@ -4,3 +4,4 @@ dist/
 *.local
 .expo/
 .DS_Store
+.env.local
